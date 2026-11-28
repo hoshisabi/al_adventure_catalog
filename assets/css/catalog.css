@@ -244,6 +244,18 @@ a:hover { color: var(--link-hover); }
   margin: 0 0.5rem;
 }
 
+.catalog-credit {
+  margin-top: 0.75rem;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.catalog-credit a {
+  color: var(--link) !important;
+}
+
+.catalog-credit a:hover { color: var(--link-hover) !important; }
+
 #last-update-container {
   font-family: var(--font-mono);
   font-size: 0.65rem;
