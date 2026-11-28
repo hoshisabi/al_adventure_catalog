@@ -245,7 +245,7 @@ a:hover { color: var(--link-hover); }
 }
 
 .catalog-credit {
-  margin-top: 0.75rem;
+  margin: 0;
   font-size: 0.78rem;
   color: var(--text-muted);
 }
