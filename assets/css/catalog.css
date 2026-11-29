@@ -250,6 +250,8 @@ a:hover { color: var(--link-hover); }
   color: var(--text-muted);
 }
 
+.catalog-credit + .catalog-credit { margin-top: 0.5rem; }
+
 .catalog-credit a {
   color: var(--link) !important;
 }
