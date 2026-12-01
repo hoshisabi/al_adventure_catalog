@@ -126,12 +126,17 @@ def _process_html_file(file_path, args, move_when_done=True):
             os.remove(file_path)
             logger.info(f"Removed duplicate download HTML {file_name}")
 
-    # Move processed HTML file only if force is true or if data was actually new or changed
-    if move_when_done and (args.force or is_new_or_changed):
+    if not move_when_done or not os.path.exists(file_path):
+        return
+
+    # Archive HTML that produced new or changed data (or with --force); delete HTML that
+    # added nothing, since the JSON already holds everything it contains.
+    if args.force or is_new_or_changed:
         shutil.move(file_path, os.path.join(processed_html_path, file_name))
         logger.info(f"Moved {file_name} to {processed_html_path}")
-    elif move_when_done:
-        logger.info(f"No new data or overwrite forced for {file_name}, keeping HTML in source directory.")
+    else:
+        os.remove(file_path)
+        logger.info(f"No new data in {file_name}, deleted duplicate HTML.")
 
 
 def process_downloads():
