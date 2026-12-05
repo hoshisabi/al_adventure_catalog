@@ -30,5 +30,13 @@
   "578819": {
     "reason": "FR-DC-F&ADDM-CRC1 An Old Road To Deadsnows: listing gives no hours; 4-hour Tier 1 per the product preview",
     "fields": {"tiers": 1, "hours": "4"}
+  },
+  "601542": {
+    "reason": "PS-DC-DHEA-01 Yesterday's Today: listing title has no code (code is on the cover); description gives 'Four or Eight or Forever Hour', Tier 4, APL 20",
+    "fields": {"code": "PS-DC-DHEA-01", "is_adventure": true, "hours": "4-8", "campaigns": ["Forgotten Realms"], "season": "13 - Planescape"}
+  },
+  "601748": {
+    "reason": "FR-DC-DROP-01 Drop Dead, Gorgeous: listing gives tier only in filter tags and no hours; cover says Four-Hour, Tier 1, APL 3",
+    "fields": {"tiers": 1, "level_range": "1-4", "hours": "4", "apl": 3}
   }
 }
