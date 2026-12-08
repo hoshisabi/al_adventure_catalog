@@ -1193,6 +1193,13 @@ def _code_in_title(code_u: str, title_upper: str) -> bool:
     alt = re.sub(r'^(DDEX|DDAL)0([1-9])', r'\1\2', code_u)
     if alt != code_u and alt in title_upper:
         return True
+    # DC titles sometimes put a space before the episode number instead of a dash
+    # ("FR-DC-EVR 06 - Title" for code FR-DC-EVR-06). That is still the code.
+    dc_ep_match = re.match(r'^([A-Z]{2,}-DC-[A-Z0-9&]+(?:-[A-Z0-9&]+)*?)-(\d+(?:-\d+)*)$', code_u)
+    if dc_ep_match:
+        space_pattern = re.escape(dc_ep_match.group(1)) + r'\s+' + re.escape(dc_ep_match.group(2)) + r'(?!\d)'
+        if re.search(space_pattern, title_upper):
+            return True
     return False
 
 

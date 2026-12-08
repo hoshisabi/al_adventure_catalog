@@ -158,3 +158,14 @@ def test_code_normalization_in_extraction():
     # We need a product_id for extraction
     data = adventure.extract_data_from_html(soup, product_id="999999")
     assert data["code"] == "FR-DC-LOWERCASE-01"
+
+
+@pytest.mark.parametrize("title, expected", [
+    ("FR-DC-EVR 06 - Hollowed Out", True),      # space before the episode number
+    ("FR-DC-EVR-06 Hollowed Out", True),
+    ("FR-DC-EVR 60 - Something Else", False),   # different episode
+    ("FR-DC-EVR 066 - Something Else", False),  # episode number is only a prefix match
+    ("Hollowed Out", False),
+])
+def test_code_in_title_accepts_space_before_dc_episode(title, expected):
+    assert adventure._code_in_title("FR-DC-EVR-06", title.upper()) is expected
