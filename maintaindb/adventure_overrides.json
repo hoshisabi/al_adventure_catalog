@@ -38,5 +38,13 @@
   "601748": {
     "reason": "FR-DC-DROP-01 Drop Dead, Gorgeous: listing gives tier only in filter tags and no hours; cover says Four-Hour, Tier 1, APL 3",
     "fields": {"tiers": 1, "level_range": "1-4", "hours": "4", "apl": 3}
+  },
+  "602331": {
+    "reason": "FR-DC-EVR-04: listing title carries the series number (\"04 - \"); the cover title is Into The Spider's Web",
+    "fields": {"title": "Into The Spider's Web"}
+  },
+  "602334": {
+    "reason": "FR-DC-EVR-05: listing title carries the series number (\"05 - \"); display title drops it to match FR-DC-EVR-04",
+    "fields": {"title": "The Hunted"}
   }
 }
