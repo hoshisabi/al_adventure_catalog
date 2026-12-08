@@ -97,10 +97,14 @@ def _process_html_file(file_path, args, move_when_done=True):
     overrides = load_adventure_overrides()
     apply_adventure_overrides(product_id, merged_json_data, overrides)
 
-    # Check if any values were changed or if it's a new file
+    # Check if any values were changed or if it's a new file. last_update is set to the
+    # current day on every parse, so it is left out; otherwise any re-download processed
+    # on a later day counts as changed.
     is_new_or_changed = not output_exists
     if not is_new_or_changed:
         for key, new_value in merged_json_data.items():
+            if key == 'last_update':
+                continue
             if key not in existing_json_data:
                 # New field added
                 is_new_or_changed = True
@@ -116,9 +120,12 @@ def _process_html_file(file_path, args, move_when_done=True):
     final_data = merge_adventure_data(existing_json_data, merged_json_data, args.force, args.careful)
     apply_adventure_overrides(product_id, final_data, overrides)
 
-    with open(output_file_path, 'w') as f:
-        json.dump(final_data, f, indent=4, sort_keys=True)
-    logger.info(f"Successfully processed {file_name} and saved to {output_file_path}")
+    if args.force or is_new_or_changed:
+        with open(output_file_path, 'w') as f:
+            json.dump(final_data, f, indent=4, sort_keys=True)
+        logger.info(f"Successfully processed {file_name} and saved to {output_file_path}")
+    else:
+        logger.info(f"Processed {file_name}; {output_file_path} already up to date")
 
     if product_id != raw_stem and os.path.basename(file_path) == file_name:
         canonical_html = os.path.join(os.path.dirname(file_path), f"dmsguildinfo-{product_id}.html")
