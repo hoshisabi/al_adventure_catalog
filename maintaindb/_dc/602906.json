@@ -1,7 +1,9 @@
 {
     "ai_content": false,
     "apl": 8,
-    "authors": [],
+    "authors": [
+        "Maricris Ricana"
+    ],
     "campaigns": [
         "Forgotten Realms"
     ],
@@ -10,10 +12,10 @@
     "full_title": "FR-DC-GON-01 The Gone Trilogy Bundle [BUNDLE]",
     "hours": "4",
     "is_adventure": false,
-    "last_update": "20261211",
+    "last_update": "20261216",
     "level_range": "5-10",
     "payWhatYouWant": false,
-    "price": null,
+    "price": 10.17,
     "product_id": "602906",
     "season": null,
     "tiers": 2,
