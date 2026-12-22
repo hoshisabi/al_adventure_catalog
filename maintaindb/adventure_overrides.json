@@ -38,5 +38,9 @@
   "601748": {
     "reason": "FR-DC-DROP-01 Drop Dead, Gorgeous: listing gives tier only in filter tags and no hours; cover says Four-Hour, Tier 1, APL 3",
     "fields": {"tiers": 1, "level_range": "1-4", "hours": "4", "apl": 3}
+  },
+  "604267": {
+    "reason": "FR-DC-DHEA-02 Excavation at Gravelshore: listing gives no code; taken from the PDF filename",
+    "fields": {"code": "FR-DC-DHEA-02", "campaigns": ["Forgotten Realms"], "is_adventure": true}
   }
 }
