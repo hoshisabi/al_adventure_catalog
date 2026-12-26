@@ -1,6 +1,6 @@
 {
     "tier": {
-        "Tier 1": 948,
+        "Tier 1": 949,
         "Tier 2": 949,
         "Tier 3": 389,
         "Tier 4": 108,
@@ -10,13 +10,13 @@
         "1 Hours": 29,
         "2 Hours": 658,
         "All Others": 240,
-        "4 Hours": 1624,
+        "4 Hours": 1625,
         "8 Hours": 16,
         "6 Hours": 58,
         "Unknown": 168
     },
     "campaign": {
-        "Forgotten Realms": 2242,
+        "Forgotten Realms": 2243,
         "Ravenloft": 112,
         "Unknown": 12,
         "Dragonlance": 74,
@@ -36,7 +36,7 @@
         "10 - Icewind Dale": 186,
         "11 - Wild Beyond the Witchlight": 237,
         "12 - Spelljammer": 316,
-        "13 - Planescape": 125
+        "13 - Planescape": 126
     },
     "season_excluded": {
         "No season": 1246,
@@ -49,7 +49,7 @@
         "9 - Baldur's Gate: Descent into Avernus": 1
     },
     "ai_assisted": {
-        "Human-created (disclosed)": 1506,
+        "Human-created (disclosed)": 1507,
         "Not disclosed": 790,
         "AI assisted": 109
     },
@@ -104,6 +104,6 @@
             "Headed My Way?": 2
         }
     },
-    "total": 2405,
-    "timestamp": "20261223184112"
+    "total": 2406,
+    "timestamp": "20261226140351"
 }
