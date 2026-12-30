@@ -46,5 +46,9 @@
   "600603": {
     "reason": "FR-DC-APAB-03 The Balance of Nature: listing gives no hours; 'A Four-Hour Adventure for Tier 4 Characters. Optimized for APL 20.' per the product",
     "fields": {"hours": "4"}
+  },
+  "605680": {
+    "reason": "All Paladins are Bad [BUNDLE]: listing gives no author; presumed to be the author of the included adventures (FR-DC-APAB-01..03)",
+    "fields": {"authors": ["Jieying Ji"]}
   }
 }
