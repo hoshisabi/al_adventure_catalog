@@ -42,5 +42,9 @@
   "604267": {
     "reason": "FR-DC-DHEA-02 Excavation at Gravelshore: listing gives no code; taken from the PDF filename",
     "fields": {"code": "FR-DC-DHEA-02", "campaigns": ["Forgotten Realms"], "is_adventure": true}
+  },
+  "600603": {
+    "reason": "FR-DC-APAB-03 The Balance of Nature: listing gives no hours; 'A Four-Hour Adventure for Tier 4 Characters. Optimized for APL 20.' per the product",
+    "fields": {"hours": "4"}
   }
 }
