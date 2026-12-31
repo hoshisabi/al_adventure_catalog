@@ -1,7 +1,7 @@
 {
     "tier": {
         "Tier 1": 949,
-        "Tier 2": 949,
+        "Tier 2": 950,
         "Tier 3": 389,
         "Tier 4": 110,
         "Unknown": 11
@@ -10,13 +10,13 @@
         "1 Hours": 29,
         "2 Hours": 658,
         "All Others": 240,
-        "4 Hours": 1627,
+        "4 Hours": 1628,
         "8 Hours": 16,
         "6 Hours": 58,
         "Unknown": 168
     },
     "campaign": {
-        "Forgotten Realms": 2245,
+        "Forgotten Realms": 2246,
         "Ravenloft": 112,
         "Unknown": 12,
         "Dragonlance": 74,
@@ -39,7 +39,7 @@
         "13 - Planescape": 126
     },
     "season_excluded": {
-        "No season": 1248,
+        "No season": 1249,
         "Embers of War": 12,
         "Oracle of War": 25,
         "Eberron Salvage Mission": 28,
@@ -49,7 +49,7 @@
         "9 - Baldur's Gate: Descent into Avernus": 1
     },
     "ai_assisted": {
-        "Human-created (disclosed)": 1509,
+        "Human-created (disclosed)": 1510,
         "Not disclosed": 790,
         "AI assisted": 109
     },
@@ -104,6 +104,6 @@
             "Headed My Way?": 2
         }
     },
-    "total": 2408,
-    "timestamp": "20261230172927"
+    "total": 2409,
+    "timestamp": "20261231004522"
 }

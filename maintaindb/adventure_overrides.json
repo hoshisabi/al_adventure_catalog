@@ -50,5 +50,9 @@
   "605680": {
     "reason": "All Paladins are Bad [BUNDLE]: listing gives no author; presumed to be the author of the included adventures (FR-DC-APAB-01..03)",
     "fields": {"authors": ["Jieying Ji"]}
+  },
+  "605730": {
+    "reason": "FR-DC-JK-01 The Lost Relics of Zorbanga: code appears only on the cover image, not in the listing text",
+    "fields": {"code": "FR-DC-JK-01", "campaigns": ["Forgotten Realms"], "is_adventure": true}
   }
 }
